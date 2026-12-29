@@ -1,0 +1,3 @@
+id,xyz,charge,spin,mode,output
+water,water.xyz,0,0,rks,water.npz
+water_cation,water.xyz,1,1,uks,water_cation.npz
